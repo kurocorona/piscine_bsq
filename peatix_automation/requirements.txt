@@ -1,0 +1,11 @@
+# Peatix Automation Dependencies
+# ================================
+
+# ブラウザ自動化 (Playwright)
+playwright>=1.40.0
+
+# 環境変数管理 (オプション)
+python-dotenv>=1.0.0
+
+# HTTPリクエスト (Notion API連携用、将来拡張)
+requests>=2.31.0
